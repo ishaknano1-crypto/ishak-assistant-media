@@ -1,0 +1,20 @@
+
+from flask import Flask
+
+app = Flask(__name__)
+
+@app.route("/")
+def home():
+    return """
+    <html>
+    <head><title>Ishak Assistant</title></head>
+    <body style="text-align:center;font-family:Arial;padding:40px">
+        <h1>Welcome to Ishak Assistant</h1>
+        <p>Telegram Media Web App</p>
+        <p>Server is running!</p>
+    </body>
+    </html>
+    """
+
+if __name__ == "__main__":
+    app.run(host="0.0.0.0", port=10000)
